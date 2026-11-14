@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kirill Kireev — ML engineer on T-Bank’s Nulla team. National AI Olympiad: 11th place, 31,065 total participants. NEOAI participant and candidate for the Russian national AI team.">
+  <title>Kirill Kireev — ML Engineer</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="shell header">
+    <a class="wordmark" href="./" aria-label="Kirill Kireev, home"><img src="./assets/mark.svg" width="32" height="32" alt="">Kirill Kireev</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="shell">
+    <section class="intro" aria-labelledby="name">
+      <div class="intro-copy">
+        <p class="eyebrow role-label">Machine learning engineer</p>
+        <h1 id="name">Kirill Kireev</h1>
+        <p class="intro-text">I build applied ML systems and study how well they work. At T-Bank, I develop benchmarks for AI agents that investigate security vulnerabilities.</p>
+        <p class="current"><span class="status-dot" aria-hidden="true"></span>Developer Intern on the Nulla team at T-Bank</p>
+        <div class="intro-links" aria-label="Contact and profiles">
+          <a href="mailto:kirill.kireev.kk@gmail.com">Email</a>
+          <a href="https://t.me/ki_kireev">Telegram <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Lambdaderta">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/kirill-kireev-a7b63b439/">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://www.kaggle.com/lambdaderta">Kaggle <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="downloads" aria-label="Résumé PDFs">
+          <a class="button primary" href="./cv/kirill-kireev-en.pdf">Résumé · EN <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="./cv/kirill-kireev-ru.pdf">Résumé · RU <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="recognition" aria-label="Olympiad background">
+          <a href="#achievements" class="primary-recognition">National AI Olympiad · 11th place · 31,065 total participants</a>
+          <a href="#achievements">NEOAI participant</a>
+          <a href="#achievements">Candidate for the Russian national AI team</a>
+        </div>
+      </div>
+      <img class="portrait" src="./assets/portrait.png" width="1254" height="1254" alt="Portrait of Kirill Kireev" fetchpriority="high">
+    </section>
+
+    <section id="about" class="page-section" aria-labelledby="about-heading">
+      <div class="about-layout">
+        <h2 id="about-heading">About me</h2>
+        <div class="prose">
+          <p>I’m a machine learning engineer and a math and computer science student at Central University, class of 2030. I’ve liked probability and statistics since school, and got into ML through AI olympiads and data analysis competitions. I also completed the Yandex Lyceum machine learning program with honors.</p>
+          <p>My work has taken me from forecasting sales of everyday products to predicting how bank customers respond to changes in fees. Those projects involved more than fitting models: I worked with the underlying data sources, built features, compared predictions, and helped make them available to other parts of the system. I still enjoy tabular ML, particularly when a better understanding of the data leads to a useful feature.</p>
+          <p>Now I work on AI agent evaluation in the Nulla team at T-Bank. Information security interests me because an agent has to do more than produce a plausible explanation: it has to investigate a system and reach a finding that a security engineer can check. My work focuses on testing that ability against cases drawn from past vulnerabilities.</p>
+          <p>Outside work, I’m especially interested in recommender systems and robotics. Both bring several areas together: understanding behaviour and feedback in recommendations, or connecting language, vision, and movement in a robot. I’m exploring reinforcement learning through recommendation experiments and robotics. I also work on tools for coordinating people and AI agents across teams; TeamWeave grew out of that interest.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="page-section" aria-labelledby="experience-heading">
+      <div class="section-heading">
+        <h2 id="experience-heading">Experience</h2>
+      </div>
+      <article class="current-work">
+        <div>
+          <p class="eyebrow role-label">Oct 2026 — Present</p>
+          <h3>T-Bank · Nulla</h3>
+          <p class="work-role">Developer Intern</p>
+        </div>
+        <div class="prose">
+          <p>Nulla is a multi-agent AI system for information security. The team is building agents that can investigate applications and infrastructure, use tools, and check possible vulnerabilities. The aim is to help security engineers carry out more of this work without having to perform every step manually.</p>
+          <p>My part is building benchmarks from historical vulnerabilities at T-Bank, integrating them into evaluation pipelines, and measuring agent performance on those cases. Past findings give us concrete problems to test against. I’m interested in using those tests to understand where an agent’s investigation succeeds or breaks down, and whether changes to the system actually improve its results.</p>
+        </div>
+      </article>
+      <div class="entry-list">
+        <article class="entry">
+          <div><h3>MirFoods</h3><p class="work-role">ML Engineer Intern, R&amp;D · Feb–Sep 2026</p></div>
+          <div class="prose">
+            <p>In R&amp;D ML, I built sales forecasts for food products to support demand planning and pricing. The data came from retail sales, shipments, prices, promotions, and stock levels. I reduced forecast WAPE from 25–35% to 10–15%, depending on the SKU.</p>
+            <p>I also worked on the data platform behind these studies: connecting sources, checking their quality, and building three analytics marts. This included studying how brand awareness, distribution, prices, and promotions relate to sales over time. Alongside that work, I contribute to a platform for analysing taste preferences, market trends, and potential new flavour combinations.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <div><h3>Unitarius</h3><p class="work-role">ML Engineer · Project for Fora Bank, 2026</p></div>
+          <div class="prose">
+            <p>Unitarius helps a bank choose fee structures for its customers. A higher fee does not necessarily mean more revenue if it changes how someone uses the product. Our ML work addressed both sides of that decision: predicting customer response to a tariff change and estimating revenue under different conditions.</p>
+            <p>I worked on the models, feature engineering, and comparisons between approaches, as well as serving predictions through an API. I spent six months on this project for Fora Bank alongside my work at MirFoods.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="page-section" aria-labelledby="projects-heading">
+      <div class="section-heading">
+        <h2 id="projects-heading">Selected work</h2>
+        <span class="eyebrow">01–03 / Projects</span>
+      </div>
+      <div class="project-list">
+        <article class="project">
+          <div class="project-heading">
+            <p class="eyebrow project-label"><span>01</span> Recommendations</p>
+            <h3>T-Lab RecSys</h3>
+            <p class="project-subtitle">Learning what a listener actually likes</p>
+            <a class="project-link" href="https://github.com/Lambdaderta/tlab_recsys">Experiments and code <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="prose">
+            <p>A played track is not necessarily a track someone likes. I explored this using Yambda-50M, a music listening dataset with 10,000 users. Tracks pushed by the recommender were often background listening; a like was much more informative about whether someone would later seek out that artist themselves. That distinction shaped what I trained the models to predict.</p>
+            <p>I ran two studies. The first asked whether automatically constructed features and relationships between listeners, tracks, and artists could improve recommendations. Combining that information with a ranker improved new-track NDCG@10 from <strong>0.0755 to 0.0873</strong> in the 2,000-user reranking experiment.</p>
+            <p>The second tested offline reinforcement learning on the full 10,000-user dataset. It improved the sequential model I started with, but a well-tuned collaborative filtering baseline still performed better. In another experiment, optimising an estimated reward made that estimate rise while recommendation quality fell. These results pushed me to look more closely at the feedback signal and what each evaluation target measures. The repository includes the comparisons, time-based evaluation, and limitations.</p>
+          </div>
+        </article>
+        <article class="project" id="aio">
+          <div class="project-heading">
+            <p class="eyebrow project-label"><span>02</span> Agents &amp; robotics</p>
+            <h3>AIO</h3>
+            <p class="project-subtitle">Connecting a language model to a real robot</p>
+            <a class="project-link" href="https://github.com/Lambdaderta/aio_robot">View on GitHub <span aria-hidden="true">↗</span></a>
+            <figure class="project-photo">
+              <a href="./assets/aio-arm-studio.png" aria-label="Open the full-size AIO robot photo">
+                <img src="./assets/aio-arm-studio.png" width="1086" height="1448" alt="The physical AIO robotic arm: a white 3D-printed frame, exposed servos, gripper, and cylindrical base." loading="lazy">
+              </a>
+              <figcaption>My physical AIO prototype.</figcaption>
+            </figure>
+          </div>
+          <div class="prose">
+            <p>AIO is my local-first agent system for a homemade robotic arm. I wanted to connect natural-language requests to physical actions, with an implementation I could inspect and change myself. The working prototype accepts voice or text, lets a local language model choose tools, and sends the resulting commands to an Arduino-based arm.</p>
+            <p>The central design decision was to keep the model separate from low-level control. I wrote the tool-calling loop myself: the model requests an action, the backend validates its arguments and motion limits, and the result goes back to the model. The hardware layer handles calibrated movements. A language model proposing a command does not, by itself, make that command acceptable to execute.</p>
+            <p>The same backend is accessible through a web interface, Telegram, and an MCP connection for external agents. I also added camera-based tracking that maps human arm movement to robot commands. Today it is a working reference arm for experimenting with perception and control; adapting it to other robots and adding learned action policies are directions I want to develop further.</p>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-heading">
+            <p class="eyebrow project-label"><span>03</span> Team &amp; agent workflows</p>
+            <h3>TeamWeave</h3>
+            <p class="project-subtitle">Keeping context when work crosses teams</p>
+            <a class="project-link" href="https://github.com/Anton15K/IBM_HACK">Team repository <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="prose">
+            <p>I co-developed TeamWeave for the lablab.ai IBM Bob 2.0 Hackathon. We wanted to make agent-assisted work easier to organise across teams: show what depends on what, decide where a person should review the result, and hand work to another team without losing its context.</p>
+            <p>A project is represented as a graph of tasks connected to a Git workspace. Agent tasks pass results to the next step, while human review gates let someone approve the work or request changes. A cross-team handoff creates an inbox item linked to the original result. Tasks can run through IBM Bob or an OpenAI-compatible model, so the workflow is not tied to one model provider.</p>
+            <p>The working application keeps execution history, including the prompt, upstream results, and code state around each attempt. Tasks using the same workspace run one at a time to avoid conflicting edits. The result is a shared workspace for people and agents, with team boards, review, and traceable handoffs. The repository includes the local full-stack application and the hackathon submission materials.</p>
+          </div>
+        </article>
+      </div>
+      <p class="secondary-project">Also built <a href="https://github.com/Lambdaderta/local_search">Local Search ↗</a>, an Android app for searching a photo gallery in Russian or English entirely offline.</p>
+    </section>
+
+    <section id="achievements" class="page-section" aria-labelledby="achievements-heading">
+      <div class="about-layout">
+        <h2 id="achievements-heading">Competitions</h2>
+        <div class="prose">
+          <div class="competition-highlight">
+            <p class="eyebrow role-label">National AI Olympiad · 2025</p>
+            <h3>11th place</h3>
+            <p><strong>31,065 total participants</strong></p>
+            <p class="competition-description">Prize winner. Built a retrieval-augmented generation pipeline and a multimodal regression model during the competition.</p>
+          </div>
+          <div class="competition-secondary">
+            <p class="eyebrow role-label">International AI olympiad</p>
+            <h3>NEOAI</h3>
+            <p>Participant in the Northern Eurasia Olympiad in Artificial Intelligence.</p>
+          </div>
+          <p class="team-candidacy"><strong>Candidate for the Russian national AI team</strong></p>
+          <p>In DANO, my team won <strong>four data analysis cases in 2025</strong>. That work involved investigating datasets, testing statistical hypotheses, and explaining the results; the <a href="https://github.com/Lambdaderta/dano">notebooks and presentations are on GitHub</a>. I also placed <strong>third in the Moscow Masters machine learning championship</strong>.</p>
+          <p>I’ve also competed in Avito ML Cup, Data Fusion, and reinforcement learning competitions on Kaggle. Avito ML Cup gave me experience with recommendation tasks, which I’ve continued to explore in my own experiments. Competitions remain a way for me to work on unfamiliar problems alongside the longer projects above.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="shell footer">
+    <div class="contact-heading">
+      <h2>Contact</h2>
+      <p>Email or message me on Telegram.</p>
+    </div>
+    <address class="contact-grid">
+      <a href="mailto:kirill.kireev.kk@gmail.com"><span class="contact-label">Email</span><span>kirill.kireev.kk@gmail.com</span></a>
+      <a href="https://t.me/ki_kireev"><span class="contact-label">Telegram</span><span>@ki_kireev <span aria-hidden="true">↗</span></span></a>
+      <a href="https://github.com/Lambdaderta"><span class="contact-label">GitHub</span><span>Lambdaderta <span aria-hidden="true">↗</span></span></a>
+      <a href="https://www.linkedin.com/in/kirill-kireev-a7b63b439/"><span class="contact-label">LinkedIn</span><span>Kirill Kireev <span aria-hidden="true">↗</span></span></a>
+      <a href="https://www.kaggle.com/lambdaderta"><span class="contact-label">Kaggle</span><span>lambdaderta <span aria-hidden="true">↗</span></span></a>
+    </address>
+  </footer>
+</body>
+</html>
