@@ -23,7 +23,7 @@
       <div class="intro-copy">
         <p class="eyebrow role-label">Machine learning engineer</p>
         <h1 id="name">Kirill Kireev</h1>
-        <p class="intro-text">I build applied ML systems and study how well they work. At T-Bank, I develop benchmarks for AI agents that investigate security vulnerabilities.</p>
+        <p class="intro-text">I build applied ML systems and study how well they work. At T-Bank, I build benchmarks for security agents and work on the agent that prepares their test environments.</p>
         <p class="current"><span class="status-dot" aria-hidden="true"></span>Developer Intern on the Nulla team at T-Bank</p>
         <div class="intro-links" aria-label="Contact and profiles">
           <a href="mailto:kirill.kireev.kk@gmail.com">Email</a>
@@ -51,7 +51,7 @@
         <div class="prose">
           <p>I’m a machine learning engineer and a math and computer science student at Central University, class of 2030. I’ve liked probability and statistics since school, and got into ML through AI olympiads and data analysis competitions. I also completed the Yandex Lyceum machine learning program with honors.</p>
           <p>My work has taken me from forecasting sales of everyday products to predicting how bank customers respond to changes in fees. Those projects involved more than fitting models: I worked with the underlying data sources, built features, compared predictions, and helped make them available to other parts of the system. I still enjoy tabular ML, particularly when a better understanding of the data leads to a useful feature.</p>
-          <p>Now I work on AI agent evaluation in the Nulla team at T-Bank. Information security interests me because an agent has to do more than produce a plausible explanation: it has to investigate a system and reach a finding that a security engineer can check. My work focuses on testing that ability against cases drawn from past vulnerabilities.</p>
+          <p>Now I work on agent evaluation and tooling in the Nulla team at T-Bank. What I like about security work is that a convincing answer is not enough: the result has to be something a security engineer can check.</p>
           <p>Outside work, I’m especially interested in recommender systems and robotics. Both bring several areas together: understanding behaviour and feedback in recommendations, or connecting language, vision, and movement in a robot. I’m exploring reinforcement learning through recommendation experiments and robotics. I also work on tools for coordinating people and AI agents across teams; TeamWeave grew out of that interest.</p>
         </div>
       </div>
@@ -68,8 +68,8 @@
           <p class="work-role">Developer Intern</p>
         </div>
         <div class="prose">
-          <p>Nulla is a multi-agent AI system for information security. The team is building agents that can investigate applications and infrastructure, use tools, and check possible vulnerabilities. The aim is to help security engineers carry out more of this work without having to perform every step manually.</p>
-          <p>My part is building benchmarks from historical vulnerabilities at T-Bank, integrating them into evaluation pipelines, and measuring agent performance on those cases. Past findings give us concrete problems to test against. I’m interested in using those tests to understand where an agent’s investigation succeeds or breaks down, and whether changes to the system actually improve its results.</p>
+          <p>Nulla builds AI agents for application security. I build benchmarks on ML Core and integrate them into our evaluation pipelines. We evaluate three kinds of work separately: setting up a test environment, testing it for security issues, and fixing vulnerabilities. Past findings give us concrete cases to evaluate against.</p>
+          <p>I also work on Environment Builder, the agent that builds production-like Docker test environments from repositories. My proposal was to simplify the harness and tool interfaces so that the tools take care of routine setup work while the agent decides which build steps the repository needs.</p>
         </div>
       </article>
       <div class="entry-list">
